@@ -1,4 +1,4 @@
-# Hi, I'm Eytan 👋
+# Hi, I'm Eytan Abramowitz 👋
 
 🛠️ Mechanical engineering student at Columbia University
 
